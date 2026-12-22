@@ -1,0 +1,15 @@
+{
+  "name": "contrelle-landing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/story.js --bundle --minify --format=esm --outfile=dist/story.js",
+    "serve": "python -m http.server 5179"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
